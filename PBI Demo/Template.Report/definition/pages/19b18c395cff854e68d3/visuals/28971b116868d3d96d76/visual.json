@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
   "name": "28971b116868d3d96d76",
   "position": {
     "x": 1285,
@@ -20,14 +20,12 @@
                 "Aggregation": {
                   "Expression": {
                     "Column": {
-                      "Column": {
-                        "Expression": {
-                          "SourceRef": {
-                            "Entity": "financials"
-                          }
-                        },
-                        "Property": "Date"
-                      }
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "financials"
+                        }
+                      },
+                      "Property": "Date"
                     }
                   },
                   "Function": 5

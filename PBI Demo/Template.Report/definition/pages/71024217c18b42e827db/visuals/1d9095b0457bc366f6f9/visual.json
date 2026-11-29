@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
   "name": "1d9095b0457bc366f6f9",
   "position": {
     "x": 650,
@@ -58,14 +58,12 @@
                 "Aggregation": {
                   "Expression": {
                     "Column": {
-                      "Column": {
-                        "Expression": {
-                          "SourceRef": {
-                            "Entity": "financials"
-                          }
-                        },
-                        "Property": "Sales"
-                      }
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "financials"
+                        }
+                      },
+                      "Property": "Sales"
                     }
                   },
                   "Function": 0
@@ -84,14 +82,12 @@
               "Aggregation": {
                 "Expression": {
                   "Column": {
-                    "Column": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "financials"
-                        }
-                      },
-                      "Property": "Sales"
-                    }
+                    "Expression": {
+                      "SourceRef": {
+                        "Entity": "financials"
+                      }
+                    },
+                    "Property": "Sales"
                   }
                 },
                 "Function": 0

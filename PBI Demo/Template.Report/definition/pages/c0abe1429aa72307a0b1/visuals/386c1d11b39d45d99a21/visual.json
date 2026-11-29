@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
   "name": "386c1d11b39d45d99a21",
   "position": {
     "x": 650,
@@ -32,25 +32,6 @@
             }
           ]
         },
-        "Series": {
-          "projections": [
-            {
-              "field": {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "financials"
-                    }
-                  },
-                  "Property": "Country"
-                }
-              },
-              "queryRef": "financials.Country",
-              "nativeQueryRef": "Country",
-              "active": true
-            }
-          ]
-        },
         "Y": {
           "projections": [
             {
@@ -58,14 +39,12 @@
                 "Aggregation": {
                   "Expression": {
                     "Column": {
-                      "Column": {
-                        "Expression": {
-                          "SourceRef": {
-                            "Entity": "financials"
-                          }
-                        },
-                        "Property": "Gross Sales"
-                      }
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "financials"
+                        }
+                      },
+                      "Property": "Gross Sales"
                     }
                   },
                   "Function": 0
@@ -84,14 +63,12 @@
               "Aggregation": {
                 "Expression": {
                   "Column": {
-                    "Column": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "financials"
-                        }
-                      },
-                      "Property": "Gross Sales"
-                    }
+                    "Expression": {
+                      "SourceRef": {
+                        "Entity": "financials"
+                      }
+                    },
+                    "Property": "Gross Sales"
                   }
                 },
                 "Function": 0

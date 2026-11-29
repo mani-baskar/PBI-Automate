@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
   "name": "da0284a38dc09e03bf10",
   "position": {
     "x": 15,
@@ -50,7 +50,7 @@
             }
           ]
         },
-        "Y": {
+        "ColumnY": {
           "projections": [
             {
               "field": {
@@ -73,7 +73,7 @@
             }
           ]
         },
-        "Y2": {
+        "LineY": {
           "projections": [
             {
               "field": {
