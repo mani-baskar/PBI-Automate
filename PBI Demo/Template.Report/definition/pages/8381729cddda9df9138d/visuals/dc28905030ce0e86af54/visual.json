@@ -32,6 +32,12 @@
             }
           ]
         },
+        "ColumnY": {
+          "projections": []
+        },
+        "LineY": {
+          "projections": []
+        },
         "Series": {
           "projections": [
             {
@@ -50,30 +56,7 @@
             }
           ]
         },
-        "ColumnY": {
-          "projections": [
-            {
-              "field": {
-                "Aggregation": {
-                  "Expression": {
-                    "Column": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "financials"
-                        }
-                      },
-                      "Property": "Gross Sales"
-                    }
-                  },
-                  "Function": 0
-                }
-              },
-              "queryRef": "Sum(financials.Gross Sales)",
-              "nativeQueryRef": "Sum of Gross Sales"
-            }
-          ]
-        },
-        "LineY": {
+        "Y": {
           "projections": [
             {
               "field": {
@@ -95,6 +78,29 @@
               "nativeQueryRef": "Sum of Profit"
             }
           ]
+        },
+        "Y2": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "financials"
+                        }
+                      },
+                      "Property": "Gross Sales"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(financials.Gross Sales)",
+              "nativeQueryRef": "Sum of Gross Sales"
+            }
+          ]
         }
       },
       "sortDefinition": {
@@ -109,7 +115,7 @@
                         "Entity": "financials"
                       }
                     },
-                    "Property": "Gross Sales"
+                    "Property": "Profit"
                   }
                 },
                 "Function": 0
@@ -180,44 +186,6 @@
           }
         },
         "type": "Categorical"
-      },
-      {
-        "name": "c4d08d48dd113c50869d",
-        "field": {
-          "Aggregation": {
-            "Expression": {
-              "Column": {
-                "Expression": {
-                  "SourceRef": {
-                    "Entity": "financials"
-                  }
-                },
-                "Property": "Gross Sales"
-              }
-            },
-            "Function": 0
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "6f564d83f3549563517c",
-        "field": {
-          "Aggregation": {
-            "Expression": {
-              "Column": {
-                "Expression": {
-                  "SourceRef": {
-                    "Entity": "financials"
-                  }
-                },
-                "Property": "Profit"
-              }
-            },
-            "Function": 0
-          }
-        },
-        "type": "Advanced"
       }
     ]
   }

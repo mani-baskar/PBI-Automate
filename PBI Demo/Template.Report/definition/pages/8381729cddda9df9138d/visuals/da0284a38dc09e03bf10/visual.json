@@ -32,6 +32,12 @@
             }
           ]
         },
+        "ColumnY": {
+          "projections": []
+        },
+        "LineY": {
+          "projections": []
+        },
         "Series": {
           "projections": [
             {
@@ -50,7 +56,7 @@
             }
           ]
         },
-        "ColumnY": {
+        "Y": {
           "projections": [
             {
               "field": {
@@ -73,7 +79,7 @@
             }
           ]
         },
-        "LineY": {
+        "Y2": {
           "projections": [
             {
               "field": {
@@ -180,44 +186,6 @@
           }
         },
         "type": "Categorical"
-      },
-      {
-        "name": "f9385044e242094e3c04",
-        "field": {
-          "Aggregation": {
-            "Expression": {
-              "Column": {
-                "Expression": {
-                  "SourceRef": {
-                    "Entity": "financials"
-                  }
-                },
-                "Property": "Gross Sales"
-              }
-            },
-            "Function": 0
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "4ef3be6e89a06314f188",
-        "field": {
-          "Aggregation": {
-            "Expression": {
-              "Column": {
-                "Expression": {
-                  "SourceRef": {
-                    "Entity": "financials"
-                  }
-                },
-                "Property": "Profit"
-              }
-            },
-            "Function": 0
-          }
-        },
-        "type": "Advanced"
       }
     ]
   }

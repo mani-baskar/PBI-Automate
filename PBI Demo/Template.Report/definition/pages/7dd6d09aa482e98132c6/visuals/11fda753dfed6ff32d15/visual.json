@@ -32,6 +32,12 @@
             }
           ]
         },
+        "ColumnY": {
+          "projections": []
+        },
+        "LineY": {
+          "projections": []
+        },
         "Series": {
           "projections": [
             {
@@ -50,7 +56,7 @@
             }
           ]
         },
-        "ColumnY": {
+        "Y": {
           "projections": [
             {
               "field": {
@@ -69,11 +75,11 @@
                 }
               },
               "queryRef": "Sum(financials.Gross Sales)",
-              "nativeQueryRef": "Gross Sales"
+              "nativeQueryRef": "Sum of Gross Sales"
             }
           ]
         },
-        "LineY": {
+        "Y2": {
           "projections": [
             {
               "field": {
@@ -288,25 +294,6 @@
         "type": "Categorical"
       },
       {
-        "name": "bbd577dfdc92fa34003e",
-        "field": {
-          "Aggregation": {
-            "Expression": {
-              "Column": {
-                "Expression": {
-                  "SourceRef": {
-                    "Entity": "financials"
-                  }
-                },
-                "Property": "Gross Sales"
-              }
-            },
-            "Function": 0
-          }
-        },
-        "type": "Advanced"
-      },
-      {
         "name": "ac2362882fe2c0df3d81",
         "field": {
           "Column": {
@@ -319,25 +306,6 @@
           }
         },
         "type": "Categorical"
-      },
-      {
-        "name": "7151d07ea6642be434d5",
-        "field": {
-          "Aggregation": {
-            "Expression": {
-              "Column": {
-                "Expression": {
-                  "SourceRef": {
-                    "Entity": "financials"
-                  }
-                },
-                "Property": "Profit"
-              }
-            },
-            "Function": 0
-          }
-        },
-        "type": "Advanced"
       }
     ]
   }
