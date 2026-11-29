@@ -32,12 +32,6 @@
             }
           ]
         },
-        "ColumnY": {
-          "projections": []
-        },
-        "LineY": {
-          "projections": []
-        },
         "Series": {
           "projections": [
             {
@@ -143,37 +137,5 @@
       ]
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "9b76ca45f8af4ea7dd4c",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "financials"
-              }
-            },
-            "Property": "Segment"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "6a1bfa7248a3ffc45a24",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "financials"
-              }
-            },
-            "Property": "Country"
-          }
-        },
-        "type": "Categorical"
-      }
-    ]
   }
 }

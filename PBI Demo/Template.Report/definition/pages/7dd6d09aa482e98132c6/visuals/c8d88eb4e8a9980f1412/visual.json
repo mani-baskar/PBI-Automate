@@ -32,12 +32,6 @@
             }
           ]
         },
-        "ColumnY": {
-          "projections": []
-        },
-        "LineY": {
-          "projections": []
-        },
         "Series": {
           "projections": [
             {
@@ -285,34 +279,6 @@
           ]
         },
         "howCreated": "User"
-      },
-      {
-        "name": "80ddd1f29e8c72e14ecf",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "financials"
-              }
-            },
-            "Property": "Date"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "da48a97a6fa5203400bd",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "financials"
-              }
-            },
-            "Property": "Segment"
-          }
-        },
-        "type": "Categorical"
       }
     ]
   }
