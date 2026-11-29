@@ -149,9 +149,6 @@ Analyse is read-only. It may only read PBIP/PBIR/TMDL files and create documenta
 
 No Pester or external PowerShell modules are required.
 
-## Development branches
+## Development branch
 
-- Alignment base: `dev/v1-smart-layout`
-- Analyse development: `dev/v1-model-analysis`
-
-The public `main` branch remains untouched until features are manually verified and intentionally promoted.
+Active development is on `Dev01`. It contains the Alignment, Analyse, and Theme Creation work and preserves the earlier branch histories.

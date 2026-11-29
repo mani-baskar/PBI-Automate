@@ -1,10 +1,10 @@
 # PBI Automate
 
-![V1 Windows PowerShell Tests](https://github.com/mani-baskar/PBI-Automate/actions/workflows/v1-windows-tests.yml/badge.svg?branch=dev/v1-smart-layout)
+![V1 Windows PowerShell Tests](https://github.com/mani-baskar/PBI-Automate/actions/workflows/v1-windows-tests.yml/badge.svg?branch=Dev01)
 
 Open-source Windows automation toolkit for Power BI PBIP projects.
 
-> **Development status:** V1 is under active development on `dev/v1-smart-layout`. The `main` branch is intentionally kept clean until V1 has passed Windows + Power BI Desktop manual verification.
+> **Development status:** Active development is on `Dev01`. V1 still requires Windows and Power BI Desktop manual verification before release.
 
 ## Current Service — Alignment Correction
 

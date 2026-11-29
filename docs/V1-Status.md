@@ -1,8 +1,8 @@
 # V1 Development Status
 
-Branch: `dev/v1-smart-layout`
+Branch: `Dev01`
 
-`main` is intentionally untouched until V1 passes real Power BI Desktop verification.
+Release status depends on real Power BI Desktop verification.
 
 ## Implemented
 

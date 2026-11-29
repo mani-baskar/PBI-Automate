@@ -70,15 +70,13 @@ Unsupported PBIR legacy input must fail safely with a clear message.
 
 ## Git workflow
 
-The public `main` branch must remain untouched during V1 development.
-
-Active V1 branch:
+Active development branch:
 
 ```text
-dev/v1-smart-layout
+Dev01
 ```
 
-Make visible incremental commits on the development branch. Do not merge to main until:
+Make visible incremental commits on `Dev01`. Do not declare a release until:
 
 1. automated V1 test passes on Windows PowerShell 5.1;
 2. manual test checklist passes with at least one real enhanced-PBIR report;
