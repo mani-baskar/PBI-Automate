@@ -94,13 +94,14 @@ function Add-PbiThemeUi {
     )
     $state = [pscustomobject]@{ Palette = @($palette); Colors = [ordered]@{}; Buttons = @{} }
     $makeRow = {
-        param([string]$Key,[string]$Label,[string]$Value)
+        param([string]$Key,[string]$Caption,[string]$Value)
         $row = New-Object System.Windows.Forms.FlowLayoutPanel
         $row.AutoSize = $true
         $row.WrapContents = $false
         $row.Margin = New-Object System.Windows.Forms.Padding(0,1,0,1)
         $label = New-Object System.Windows.Forms.Label
-        $label.Text = $Label
+        $label.Name = 'ThemeLabel_' + $Key
+        $label.Text = $Caption
         $label.Width = 180
         $label.Height = 28
         $label.TextAlign = 'MiddleLeft'

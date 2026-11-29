@@ -23,6 +23,7 @@ try {
             $form.Controls.Find('ThemeContent',$true).Count -eq 1) 'Theme editor attaches to the desktop shell'
         Assert-Theme ($form.Controls.Find('ThemeColor_data0',$true).Count -eq 1 -and
             $form.Controls.Find('ThemeExport',$true).Count -eq 1) 'Color picker and export controls are built'
+        Assert-Theme ($form.Controls.Find('ThemeLabel_data0',$true)[0].Text -eq 'Data color 1') 'Color row caption is retained'
     }
     finally { $form.Dispose() }
     [void][System.IO.Directory]::CreateDirectory($temp)

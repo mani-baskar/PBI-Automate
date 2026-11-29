@@ -68,8 +68,9 @@ $attachTimer.Add_Tick({
         try { & $service.Attach }
         catch {
             $message = $service.Name + ' could not load: ' + $_.Exception.Message
+            $detail = [string]$_.ScriptStackTrace
             $console = @($mainForm.Controls.Find('ProcessingConsole',$true) | Select-Object -First 1)
-            if ($console.Count -gt 0) { $console[0].AppendText(('> ' + $message + [Environment]::NewLine)) }
+            if ($console.Count -gt 0) { $console[0].AppendText(('> ' + $message + [Environment]::NewLine + $detail + [Environment]::NewLine)) }
             [void][System.Windows.Forms.MessageBox]::Show(
                 $mainForm,$message,'PBI Automate',
                 [System.Windows.Forms.MessageBoxButtons]::OK,
