@@ -1,0 +1,8 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "c0abe1429aa72307a0b1",
+  "displayName": "Donut Chart",
+  "displayOption": "FitToPage",
+  "height": 1080,
+  "width": 1920
+}
