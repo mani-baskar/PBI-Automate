@@ -26,8 +26,8 @@ function Get-PBIAutomateServices {
         [pscustomobject]@{
             Id = 'theme'
             Name = 'Theme Creation'
-            Status = 'Coming Soon'
-            Description = 'Build and apply reusable report themes.'
+            Status = 'Ready'
+            Description = 'Design and export reusable Power BI report themes.'
         },
         [pscustomobject]@{
             Id = 'visual-copy-paste'

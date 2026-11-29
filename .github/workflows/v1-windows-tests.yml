@@ -50,3 +50,7 @@ jobs:
           Set-StrictMode -Version 2.0
           $ErrorActionPreference = 'Stop'
           .\tests\Run-Analyse-SourceTests.ps1
+
+      - name: Run theme tests
+        shell: powershell
+        run: .\tests\Run-Theme-Tests.ps1

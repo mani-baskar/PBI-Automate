@@ -17,7 +17,7 @@ The WinForms shell is intentionally stable as new services are added:
    - Alignment Correction
    - Analyse
    - Change Format - Coming Soon
-   - Theme Creation - Coming Soon
+   - Theme Creation - palette and theme JSON export
    - Visual Copy Paste - Coming Soon
 3. **Selected Service Options**
    - service-specific settings and commands live above the service content
@@ -121,7 +121,7 @@ Analyse must never modify TMDL, DAX, relationships, queries or report definition
 
 ### UI
 
-`MainForm.psm1` owns the reusable application shell. Feature-specific UI extensions stay with their services; Analyse uses `AnalyseView.psm1` and business logic stays in `AnalyseService.psm1` / `Core` modules.
+`MainForm.psm1` owns the reusable application shell. Feature-specific UI extensions stay with their services; Analyse and Theme use their own view and service modules. Theme Creation exports a JSON theme and does not modify report files.
 
 `PreviewCanvas.psm1` renders schematic visual rectangles and does not modify report files.
 

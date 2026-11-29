@@ -23,6 +23,8 @@ $modules = @(
     'src\Services\Analyse\Core\SourceInspector.psm1',
     'src\Services\Analyse\Core\MarkdownWriter.psm1',
     'src\Services\Analyse\AnalyseService.psm1',
+    'src\Services\Theme\ThemeService.psm1',
+    'src\Services\Theme\ThemeView.psm1',
     'src\UI\PreviewCanvas.psm1',
     'src\UI\MainForm.psm1',
     'src\Services\Analyse\AnalyseView.psm1'
@@ -40,13 +42,12 @@ foreach ($module in $modules) {
 # Analyse is attached after the main form enters its message loop, while the
 # Show-PBIAutomateMainForm function is still alive. This preserves the proven
 # Alignment/PBIP lifecycle and lets Analyse extend the same software shell.
-$analyseAttached = $false
-$analyseAttachFailed = $false
+$serviceAttachFinished = $false
 $attachTimer = New-Object System.Windows.Forms.Timer
 $attachTimer.Interval = 50
 
 $attachTimer.Add_Tick({
-    if ($analyseAttached -or $analyseAttachFailed) { return }
+    if ($serviceAttachFinished) { return }
 
     $mainForm = $null
     foreach ($openForm in [System.Windows.Forms.Application]::OpenForms) {
@@ -58,21 +59,23 @@ $attachTimer.Add_Tick({
 
     if ($null -eq $mainForm) { return }
 
-    try {
-        Add-PbiAnalyseUi -Form $mainForm -RootPath $root | Out-Null
-        $analyseAttached = $true
-        $attachTimer.Stop()
-    }
-    catch {
-        $analyseAttachFailed = $true
-        $attachTimer.Stop()
-        [void][System.Windows.Forms.MessageBox]::Show(
-            $mainForm,
-            ('Analyse UI could not be attached: ' + $_.Exception.Message),
-            'PBI Automate - Analyse',
-            [System.Windows.Forms.MessageBoxButtons]::OK,
-            [System.Windows.Forms.MessageBoxIcon]::Error
-        )
+    $serviceAttachFinished = $true
+    $attachTimer.Stop()
+    foreach ($service in @(
+        [pscustomobject]@{ Name = 'Analyse'; Attach = { Add-PbiAnalyseUi -Form $mainForm -RootPath $root | Out-Null }.GetNewClosure() },
+        [pscustomobject]@{ Name = 'Theme Creation'; Attach = { Add-PbiThemeUi -Form $mainForm | Out-Null }.GetNewClosure() }
+    )) {
+        try { & $service.Attach }
+        catch {
+            $message = $service.Name + ' could not load: ' + $_.Exception.Message
+            $console = @($mainForm.Controls.Find('ProcessingConsole',$true) | Select-Object -First 1)
+            if ($console.Count -gt 0) { $console[0].AppendText(('> ' + $message + [Environment]::NewLine)) }
+            [void][System.Windows.Forms.MessageBox]::Show(
+                $mainForm,$message,'PBI Automate',
+                [System.Windows.Forms.MessageBoxButtons]::OK,
+                [System.Windows.Forms.MessageBoxIcon]::Error
+            )
+        }
     }
 }.GetNewClosure())
 

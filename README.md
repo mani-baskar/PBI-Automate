@@ -8,7 +8,7 @@ Open-source Windows automation toolkit for Power BI PBIP projects.
 
 ## Current Service — Alignment Correction
 
-PBI Automate is now structured as a multi-service desktop shell. Alignment Correction is the first implemented service; Change Format, Theme Creation and Visual Copy Paste are visible in the UI as Coming Soon services.
+PBI Automate is structured as a multi-service desktop shell. Alignment Correction, Analyse and Theme Creation are available; Change Format and Visual Copy Paste are listed as Coming Soon.
 
 It can:
 
@@ -30,6 +30,8 @@ It can:
 V1 does **not** edit DAX, TMDL, relationships, queries, filters, visual bindings, bookmarks, themes, mobile layouts, or unrelated formatting.
 
 ## Requirements
+
+Theme Creation lets you pick colors, generate lighter shades, and export a reusable Power BI theme JSON. See [Theme Creation](src/Services/Theme/README.md) for details and limitations.
 
 - Windows
 - Windows PowerShell 5.1
@@ -94,7 +96,7 @@ PBI-Automate/
 │  │  ├─ ServiceRegistry.psm1
 │  │  ├─ Alignment/            # implemented service
 │  │  ├─ Formatting/           # Coming Soon
-│  │  ├─ Theme/                # Coming Soon
+│  │  ├─ Theme/                # theme JSON creation and export
 │  │  └─ VisualCopyPaste/      # Coming Soon
 │  └─ UI/                      # reusable WinForms shell
 └─ tests/

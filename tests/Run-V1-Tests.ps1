@@ -203,7 +203,7 @@ try {
     Assert-True ($null -ne (Find-ControlByName -Parent $mainForm -Name 'ServiceSidebar')) 'Fixed service sidebar panel exists'
     Assert-True ($null -ne (Find-ControlByName -Parent $mainForm -Name 'Service_alignment')) 'Alignment Correction service appears in navigation'
     Assert-True ($null -ne (Find-ControlByName -Parent $mainForm -Name 'Service_formatting')) 'Change Format coming-soon service appears in navigation'
-    Assert-True ($null -ne (Find-ControlByName -Parent $mainForm -Name 'Service_theme')) 'Theme Creation coming-soon service appears in navigation'
+    Assert-True ($null -ne (Find-ControlByName -Parent $mainForm -Name 'Service_theme')) 'Theme Creation appears in navigation'
     Assert-True ($null -ne (Find-ControlByName -Parent $mainForm -Name 'Service_visual-copy-paste')) 'Visual Copy Paste coming-soon service appears in navigation'
     Assert-True ($null -ne (Find-ControlByName -Parent $mainForm -Name 'AlignmentOptionsPanel')) 'Alignment settings live in service options area'
     Assert-True ($null -ne (Find-ControlByName -Parent $mainForm -Name 'AlignmentPreviewArea')) 'Alignment preview lives below service options'

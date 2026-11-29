@@ -590,11 +590,17 @@ function Show-PBIAutomateMainForm {
         $comingOptions.Visible = $true
         $comingContent.Visible = $true
         $comingTitle.Text = [string]$service.Name
-        $comingDescription.Text = ([string]$service.Description + '  Status: Coming Soon.')
-        $comingContentLabel.Text = ([string]$service.Name + "`r`nComing Soon")
+        if ($service.Status -eq 'Ready') {
+            $comingDescription.Text = ([string]$service.Description + '  Loading service...')
+            $comingContentLabel.Text = ([string]$service.Name + "`r`nLoading service...")
+        }
+        else {
+            $comingDescription.Text = ([string]$service.Description + '  Status: Coming Soon.')
+            $comingContentLabel.Text = ([string]$service.Name + "`r`nComing Soon")
+        }
         $comingOptions.BringToFront()
         $comingContent.BringToFront()
-        Add-Activity ('Service selected: '+$service.Name+' - Coming Soon')
+        if ($service.Status -ne 'Ready') { Add-Activity ('Service selected: '+$service.Name+' - Coming Soon') }
     }
 
     foreach ($service in $services) {
